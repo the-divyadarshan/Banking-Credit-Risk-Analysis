@@ -98,9 +98,8 @@ The dashboard allows users to interactively filter customer and loan segments to
 
 ## Dashboard Preview
 
-<!-- Add your uploaded dashboard screenshot below -->
+<img width="1340" height="752" alt="Power BI Working Dashboard Screenshot 1" src="https://github.com/user-attachments/assets/7a416a29-3d1e-4ed2-ba69-0f53f7599fa3" />
 
-![Banking Credit Risk Dashboard](screenshots/dashboard-overview.png)
 
 ## Key Business Questions Addressed
 
